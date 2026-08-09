@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working as → Software Engineering at CasinoElite + upskilling in System Design<br>👯 I'm looking to collaborate on → React-based web apps and scalable frontend architecture projects<br>🤝 I'm looking for help with → frontend engineering roles at product-based companies<br>🌱 I'm currently learning → System Design (HLD/LLD), TypeScript, and distributed systems concepts<br>💬 Ask me about → React, JavaScript, API performance, frontend optimization, or system design<br>⚡ Fun fact → Dual degree in AI & Data Science — I build interfaces and understand what runs beneath them
+🔭 I'm → Software Engineering at CasinoElite + upskilling in System Design<br>👯 I'm looking to collaborate on → React-based web apps and scalable frontend architecture projects<br>🤝 I'm looking for help with → frontend engineering roles at product-based companies<br>🌱 I'm currently learning → System Design (HLD/LLD), TypeScript, and distributed systems concepts<br>💬 Ask me about → React, JavaScript, API performance, frontend optimization, or system design<br>⚡ Fun fact → Dual degree in AI & Data Science — I build interfaces and understand what runs beneath them
 
 
 # 💻 Tech Stack:
